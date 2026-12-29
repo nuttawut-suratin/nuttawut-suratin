@@ -2,7 +2,7 @@
 
 # สวัสดีครับ ผม ณัฐวุฒิ สุรทิน (บูม)
 
-**Cloud & AI Systems Builder · ผู้ก่อตั้ง [StudioFlow Cloud](https://studioflowcloud.com)**
+**System Builder, AI Educator & ผู้ก่อตั้ง [StudioFlow Cloud](https://studioflowcloud.com)** · [nuttawut.com](https://nuttawut.com)
 
 เริ่มต้นจากเส้นทางช่างภาพ (**BOOM STUDIOs**) สู่การสร้างแพลตฟอร์ม SaaS หลายผลิตภัณฑ์ (**StudioFlow Cloud**) ครบทั้งเว็บ API และโครงสร้าง Cloud ตั้งแต่ศูนย์จนใช้งานจริงภายใน **2 เดือน** ด้วยกระบวนการทำงานแบบ **AI-first Engineering Workflow**
 
@@ -61,8 +61,9 @@
 
 ## ติดต่อร่วมงาน & ที่ปรึกษา
 
-เปิดรับโอกาสงานสาย **Tech / Applied AI** และงาน **ที่ปรึกษาทางเทคนิค (Technical Consulting)** ด้านการปรับจูนประสิทธิภาพและลดต้นทุน Cloudflare Workers/D1, การออกแบบระบบ SaaS แบบ Serverless, GCP FinOps และการวาง Workflow สร้างผลิตภัณฑ์ด้วย AI
+เปิดรับโอกาส **งานประจำสาย Tech / Applied AI**, **AI Coaching / Enablement ในองค์กร**, และ **งานที่ปรึกษาทางเทคนิค (Technical Consulting)** ด้านการปรับจูนประสิทธิภาพและลดต้นทุน Cloudflare Workers/D1, การออกแบบระบบ SaaS แบบ Serverless, GCP FinOps และการวาง Workflow สร้างผลิตภัณฑ์ด้วย AI
 
-- **เว็บไซต์:** [studioflowcloud.com](https://studioflowcloud.com)
+- **เว็บไซต์พอร์ตโฟลิโอ & สอน AI:** [nuttawut.com](https://nuttawut.com)
+- **แพลตฟอร์ม SaaS:** [studioflowcloud.com](https://studioflowcloud.com)
 
 <sub>หมายเหตุ: ซอร์สโค้ดหลักของ StudioFlow Cloud ถูกเก็บเป็นส่วนตัวทั้งหมด พื้นที่สาธารณะนี้เผยแพร่เฉพาะเอกสารสถาปัตยกรรม กรณีศึกษา และเครื่องมือยูทิลิตี้แยกอิสระที่ปลอดภัยเท่านั้น</sub>

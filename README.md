@@ -2,7 +2,7 @@
 
 # Hi, I'm Nuttawut Suratin (Boom)
 
-**Cloud & AI Systems Builder · Founder of [StudioFlow Cloud](https://studioflowcloud.com)**
+**System Builder, AI Educator & Founder of [StudioFlow Cloud](https://studioflowcloud.com)** · [nuttawut.com](https://nuttawut.com)
 
 Photographer (**BOOM STUDIOs**) turned multi-product SaaS builder. Using an AI-first engineering workflow, I architected, shipped, and operated **StudioFlow Cloud** — a multi-product web, API, and cloud platform for photography studios — from zero to production in **2 months**.
 
@@ -62,8 +62,9 @@ Small, standalone operational tools distilled from production lessons (100% clea
 
 ## Work Together
 
-Open to **Senior Builder / Applied AI Engineering roles** and **Technical Consulting** (Cloudflare Workers/D1 cost & performance audits, serverless SaaS architecture, GCP FinOps, and AI-first shipping workflows).
+Open to **Full-time Tech / Applied AI Engineering roles**, **AI Enablement / Coaching for Teams**, and **Technical Consulting** (Cloudflare Workers/D1 cost & performance audits, serverless SaaS architecture, GCP FinOps, and AI-first shipping workflows).
 
-- **Platform:** [studioflowcloud.com](https://studioflowcloud.com)
+- **Personal Portfolio & AI Coaching:** [nuttawut.com](https://nuttawut.com)
+- **SaaS Platform:** [studioflowcloud.com](https://studioflowcloud.com)
 
 <sub>Note: Production source code for StudioFlow Cloud is maintained privately. Public repositories contain sanitized architecture documentation, aggregate benchmarks, and standalone utilities only.</sub>
