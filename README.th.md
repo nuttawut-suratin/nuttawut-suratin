@@ -53,6 +53,12 @@
 
 ---
 
+## บทความ & บันทึกจาก Production
+
+- **[01 · จากช่างภาพสู่ผู้สร้าง SaaS ด้วย AI: 3 บทเรียนทำให้ระบบใช้งานจริงได้ไม่พัง](https://github.com/nuttawut-suratin/ai-to-production-playbook/blob/main/articles/01-three-lessons-shipping-commercial-ai-saas.th.md)** *(English: [Read here](https://github.com/nuttawut-suratin/ai-to-production-playbook/blob/main/articles/01-three-lessons-shipping-commercial-ai-saas.md))* — สรุป 3 บทเรียนเรื่อง Zero Data Loss, ลด D1 Read `-98%`, และคุมต้นทุน GCP `~50%`
+
+---
+
 ## ติดต่อร่วมงาน & ที่ปรึกษา
 
 เปิดรับโอกาสงานสาย **Tech / Applied AI** และงาน **ที่ปรึกษาทางเทคนิค (Technical Consulting)** ด้านการปรับจูนประสิทธิภาพและลดต้นทุน Cloudflare Workers/D1, การออกแบบระบบ SaaS แบบ Serverless, GCP FinOps และการวาง Workflow สร้างผลิตภัณฑ์ด้วย AI

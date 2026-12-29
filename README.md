@@ -54,6 +54,12 @@ Small, standalone operational tools distilled from production lessons (100% clea
 
 ---
 
+## Writing & Field Notes
+
+- **[01 · From Photographer to Solo AI SaaS Builder: 3 Production Lessons](https://github.com/nuttawut-suratin/ai-to-production-playbook/blob/main/articles/01-three-lessons-shipping-commercial-ai-saas.md)** *(Also in [ภาษาไทย](https://github.com/nuttawut-suratin/ai-to-production-playbook/blob/main/articles/01-three-lessons-shipping-commercial-ai-saas.th.md))* — Practical notes on zero-data-loss deploy gates, edge DB read scaling, and cloud FinOps.
+
+---
+
 ## Work Together
 
 Open to **Senior Builder / Applied AI Engineering roles** and **Technical Consulting** (Cloudflare Workers/D1 cost & performance audits, serverless SaaS architecture, GCP FinOps, and AI-first shipping workflows).
